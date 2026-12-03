@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarp-Rakshak Lite | Snakebite Emergency Assistance &amp; Doctor Handover</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        &#128013; SARP-RAKSHAK
+        <small>Snakebite Emergency Assistance</small>
+    </div>
+
+    <nav aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#steps">How It Works</a>
+        <a href="#gallery">Snake Gallery</a>
+        <a href="#emergency">Emergency Form</a>
+        <a href="#admin">Doctor / Admin</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tagline">SMART EMERGENCY ASSISTANCE</span>
+        <h1>
+            Saving Lives Through
+            <span>Smart Snakebite Response</span>
+        </h1>
+        <p>
+            A technology-assisted educational platform for emergency
+            information collection, bystander first-aid safety guidance, and rapid WhatsApp doctor handover.
+        </p>
+        <div class="hero-actions">
+            <a href="#emergency" class="btn">Submit Emergency Information</a>
+            <a href="#steps" class="btn secondary">How It Works</a>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <h2>Emergency Assistance</h2>
+        <p>India National Emergency Number</p>
+        <a href="tel:112" class="emergency-number" aria-label="Call 112 Emergency">112</a>
+        <p>Ambulance Helpline: 108</p>
+        <a href="tel:108" class="btn emergency-btn" aria-label="Call 108 Ambulance">Call Ambulance (108)</a>
+    </div>
+</section>
+
+<section class="safety" aria-labelledby="safety-heading">
+    <h2 id="safety-heading">Important Safety Instructions</h2>
+    <div class="safety-grid">
+        <div>
+            <h3>&#10003; Keep Calm</h3>
+            <p>Keep the affected person calm and still, and arrange immediate hospital transport.</p>
+        </div>
+        <div>
+            <h3>&#10003; Keep Limb Still</h3>
+            <p>Immobilize and support the affected limb gently without tight binding.</p>
+        </div>
+        <div>
+            <h3>&#10003; Go to Hospital</h3>
+            <p>Do not delay hospital transport while completing a website or searching for a snake.</p>
+        </div>
+        <div>
+            <h3>&#10005; Do Not Cut or Tie</h3>
+            <p>Never cut, suck, apply ice/herbs, or tie tight tourniquets around the wound.</p>
+        </div>
+    </div>
+</section>
+
+<section id="steps" class="section">
+    <h2>How Sarp-Rakshak Works</h2>
+    <div class="cards">
+        <article class="card">
+            <span class="step-num">01</span>
+            <h3>Emergency Alert</h3>
+            <p>Call 112 / 108 immediately and arrange urgent transport to the nearest hospital.</p>
+        </article>
+        <article class="card">
+            <span class="step-num">02</span>
+            <h3>Information Collection</h3>
+            <p>Record patient details, bite time, GPS/manual location, and observed danger signs.</p>
+        </article>
+        <article class="card">
+            <span class="step-num">03</span>
+            <h3>Doctor Handover</h3>
+            <p>Save a unique Case ID and share a structured summary with the receiving doctor via WhatsApp.</p>
+        </article>
+    </div>
+</section>
+
+<section id="gallery" class="section">
+    <h2>Snake Reference Image Gallery</h2>
+
+    <div class="notice danger-notice">
+        <strong>IMPORTANT MEDICAL SAFETY WARNING:</strong>
+        Do not approach or capture a snake for identification. A reference image cannot confirm the snake species. If identification is uncertain, select Unknown Snake and seek medical care.
+    </div>
+
+    <p class="section-intro">
+        Educational visual references of commonly encountered medically important Indian snakes. Selecting a card below sets the <strong>educational reference only</strong> in the emergency form (distinct from an actual patient photograph).
+    </p>
+
+    <div class="cards" id="snakeGallery"></div>
+</section>
+
+<section id="emergency" class="section">
+    <h2>Patient Emergency Information Form</h2>
+    <p class="section-intro">No patient account or login is required. A patient, family member, or bystander can enter the details and submit the emergency handover form directly.</p>
+
+    <div class="form-box">
+        <h3>1. Patient Information (No Login Required)</h3>
+        <div class="form-grid-2">
+            <div>
+                <label for="formPatientName">Patient Name <span class="required-star">*</span></label>
+                <input type="text" id="formPatientName" maxlength="80" autocomplete="name" placeholder="Enter patient full name" required>
+            </div>
+            <div>
+                <label for="formPatientMobile">Mobile Number <span class="required-star">*</span></label>
+                <input type="tel" id="formPatientMobile" maxlength="13" inputmode="tel" autocomplete="tel" placeholder="10-digit Indian mobile number" required>
+            </div>
+        </div>
+        <div class="form-grid-2">
+            <div>
+                <label for="formPatientAge">Age (Optional)</label>
+                <input type="number" id="formPatientAge" min="0" max="120" placeholder="Enter age (optional)">
+            </div>
+            <div>
+                <label for="formPatientId">Generated Case ID</label>
+                <input type="text" id="formPatientId" readonly value="Generated automatically after submission">
+            </div>
+        </div>
+
+        <h3>2. Snakebite Information</h3>
+        <div class="form-grid-2">
+            <div>
+                <label for="biteDate">Date of Incident <span class="required-star">*</span></label>
+                <input type="date" id="biteDate" required>
+            </div>
+            <div>
+                <label for="biteTime">Approximate Bite Time <span class="required-star">*</span></label>
+                <input type="time" id="biteTime" required>
+            </div>
+        </div>
+
+        <div class="notice">
+            <h3>Incident Time Tracker</h3>
+            <p>Elapsed time since recorded incident:</p>
+            <h2 id="elapsedTime">Not started</h2>
+            <button type="button" class="btn secondary" onclick="startBiteTimer()">Start / Update Elapsed Timer</button>
+        </div>
+
+        <label for="bodyLocation">Bite Location on the Body (Optional)</label>
+        <input type="text" id="bodyLocation" maxlength="80" placeholder="e.g., Right lower ankle, Left hand">
+
+        <label for="snakeReference">Snake Identification Selection (Educational Reference Only) <span class="required-star">*</span></label>
+        <select id="snakeReference" onchange="syncGalleryHighlight()" required>
+            <option value="">-- Select visual reference or Unknown --</option>
+            <option value="Indian Cobra">Indian Cobra (Educational Reference Only)</option>
+            <option value="Common Krait">Common Krait (Educational Reference Only)</option>
+            <option value="Russell's Viper">Russell's Viper (Educational Reference Only)</option>
+            <option value="Saw-scaled Viper">Saw-scaled Viper (Educational Reference Only)</option>
+            <option value="Unknown / Not Identified">Unknown / Not Identified</option>
+        </select>
+
+        <div id="identificationDistinction" class="selection-summary-box">
+            <strong>Record Summary:</strong> Selected Reference: <span id="summaryRefText">None selected</span> | Actual Patient Photo: <span id="summaryPhotoText">Not uploaded</span>
+        </div>
+
+        <label for="photo">Actual Snake Photograph Upload (Optional — Only if Already Safely Available)</label>
+        <input type="file" id="photo" accept="image/jpeg,image/png,image/webp" onchange="handlePhotoChange()">
+        <span class="field-hint">Optional. Accepted formats: JPEG, PNG, WebP (Max 5 MB). Never approach a snake to take a photo.</span>
+
+        <div id="photoPreviewContainer" class="photo-preview-box hidden">
+            <strong>Uploaded Actual Photograph Preview (Distinct from Reference Gallery):</strong>
+            <img id="photoPreviewImg" src="" alt="Uploaded snake photograph preview">
+            <div class="btn-row">
+                <button type="button" class="btn outline-btn" onclick="removeSelectedPhoto()">Remove / Change Photo</button>
+            </div>
+        </div>
+
+        <h3>3. Location Information</h3>
+        <div class="notice info-notice">
+            GPS coordinates are requested only when you click the button below and grant browser location permission. If GPS is denied or unavailable, enter the location manually.
+        </div>
+
+        <div class="btn-row">
+            <button type="button" class="btn secondary" onclick="getLocation()">Share Current GPS Location</button>
+        </div>
+        <p id="locationMessage" class="status-msg" role="status" aria-live="polite"></p>
+
+        <div class="form-grid-2">
+            <div>
+                <label for="latitudeDisplay">Latitude</label>
+                <input type="text" id="latitudeDisplay" readonly placeholder="Captured via GPS if permitted">
+                <input type="hidden" id="latitude">
+            </div>
+            <div>
+                <label for="longitudeDisplay">Longitude</label>
+                <input type="text" id="longitudeDisplay" readonly placeholder="Captured via GPS if permitted">
+                <input type="hidden" id="longitude">
+            </div>
+        </div>
+
+        <label for="address">Manual Location / Village / Landmark / Nearest Hospital Road</label>
+        <input type="text" id="address" maxlength="180" placeholder="Enter village, town, landmark, or address if GPS is unavailable">
+
+        <h3>4. Doctor's Danger-Sign Checklist</h3>
+        <div class="notice danger-notice">
+            These questions collect information for the treating medical professional. They do not diagnose the patient or determine treatment.
+        </div>
+
+        <div id="dangerSigns" class="check-list" role="group" aria-label="Doctor's Danger-Sign Checklist">
+            <label><input type="checkbox" value="Difficulty breathing"> Difficulty breathing</label>
+            <label><input type="checkbox" value="Difficulty swallowing"> Difficulty swallowing</label>
+            <label><input type="checkbox" value="Unusual weakness"> Unusual weakness</label>
+            <label><input type="checkbox" value="Drooping eyelids"> Drooping eyelids</label>
+            <label><input type="checkbox" value="Blurred or double vision"> Blurred or double vision</label>
+            <label><input type="checkbox" value="Difficulty speaking"> Difficulty speaking</label>
+            <label><input type="checkbox" value="Unusual bleeding"> Unusual bleeding</label>
+            <label><input type="checkbox" value="Severe swelling"> Severe swelling</label>
+            <label><input type="checkbox" value="Severe pain"> Severe pain</label>
+            <label><input type="checkbox" value="Other symptoms"> Other symptoms</label>
+            <label><input type="checkbox" value="No symptoms reported" onchange="handleExclusiveChecklist(this)"> No symptoms reported</label>
+            <label><input type="checkbox" value="Unknown / Unable to assess" onchange="handleExclusiveChecklist(this)"> Unknown / Unable to assess</label>
+        </div>
+
+        <label for="symptomNotes">Checklist / Symptom Notes (Optional)</label>
+        <textarea id="symptomNotes" maxlength="500" placeholder="Optional details about observed signs or when symptoms began"></textarea>
+
+        <label for="additionalNotes">Additional Notes (Optional)</label>
+        <textarea id="additionalNotes" maxlength="500" placeholder="Any first aid already given, transport status, or other relevant notes"></textarea>
+
+        <div class="notice">
+            <strong>Important Medical Notice:</strong> Do not delay emergency medical care while completing this form. This platform never generates prescriptions, medication recommendations, or antivenom dosages.
+        </div>
+
+        <button type="button" id="shareDoctorBtn" class="btn whatsapp-btn" onclick="submitAndPrepareHandover()">
+            SHARE EMERGENCY DETAILS WITH DOCTOR
+        </button>
+
+        <p id="caseMessage" class="status-msg" role="status" aria-live="polite"></p>
+        <div id="handover"></div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Antivenom Information</h2>
+    <div class="notice">
+        Antivenom is a prescription biological medical treatment administered strictly by qualified healthcare professionals in a clinical facility when medically indicated. Bystanders must never attempt to administer antivenom.
+    </div>
+</section>
+
+<section class="section">
+    <h2>QR Code Generator</h2>
+    <p class="section-intro">Generate a QR code pointing directly to this emergency handover form for rapid mobile access.</p>
+    <div id="qrCode"></div>
+    <br>
+    <button type="button" class="btn" onclick="generateQR()">Generate QR Code</button>
+</section>
+
+<section id="admin" class="section">
+    <h2>Doctor / Admin Case Review Dashboard</h2>
+
+    <div class="form-box">
+        <div id="adminLoginBox">
+            <p>Authorized doctors and administrators can sign in to inspect submitted cases, view authenticated patient photos, and update review statuses.</p>
+            <div class="form-grid-2">
+                <div>
+                    <label for="adminUsername">Doctor / Admin Username</label>
+                    <input id="adminUsername" type="text" autocomplete="username">
+                </div>
+                <div>
+                    <label for="adminPassword">Password</label>
+                    <input id="adminPassword" type="password" autocomplete="current-password">
+                </div>
+            </div>
+            <button type="button" class="btn" onclick="adminLogin()">Login to Dashboard</button>
+        </div>
+
+        <p id="adminMessage" class="status-msg" role="status" aria-live="polite"></p>
+
+        <div id="adminDashboardWrapper" class="hidden">
+            <div class="admin-toolbar">
+                <input type="search" id="adminSearchInput" placeholder="Search by Case ID (SR-2026-...) or Mobile Number" oninput="debouncedAdminSearch()">
+                <select id="adminStatusFilter" onchange="loadAdminCases()">
+                    <option value="All">All Statuses</option>
+                    <option value="Submitted">Submitted</option>
+                    <option value="Under Review">Under Review</option>
+                    <option value="Reviewed">Reviewed</option>
+                    <option value="Closed">Closed</option>
+                </select>
+                <button type="button" class="btn secondary" onclick="loadAdminCases()">Refresh</button>
+                <button type="button" class="btn outline-btn" onclick="adminLogout()">Logout</button>
+            </div>
+            <div id="adminDashboard"></div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <h3>Sarp-Rakshak Lite</h3>
+    <p>Technology for emergency information and healthcare communication.</p>
+    <p>Educational prototype &amp; doctor handover tool. Not a medical diagnostic system.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

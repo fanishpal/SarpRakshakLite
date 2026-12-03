@@ -1,0 +1,16 @@
+{
+  "centres": [
+    {
+      "id": "CEN-01",
+      "name": "National Emergency Helpline",
+      "phone": "112",
+      "notes": "Integrated emergency response number in India"
+    },
+    {
+      "id": "CEN-02",
+      "name": "Ambulance Services",
+      "phone": "108",
+      "notes": "Emergency medical transport and ambulance dispatch"
+    }
+  ]
+}

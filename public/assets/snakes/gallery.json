@@ -1,0 +1,54 @@
+{
+  "snakes": [
+    {
+      "id": "indian-cobra",
+      "commonName": "Indian Cobra",
+      "scientificName": "Naja naja",
+      "formValue": "Indian Cobra",
+      "image": "assets/snakes/indian-cobra.svg",
+      "description": "Medium-to-large snake capable of spreading a wide neck hood, often showing a spectacle-shaped pattern on the back of the hood. Visual reference only.",
+      "attribution": "Sarp-Rakshak Educational Medical Illustration (Original SVG Diagram)",
+      "license": "CC BY-SA 4.0 (Educational Reference)"
+    },
+    {
+      "id": "common-krait",
+      "commonName": "Common Krait",
+      "scientificName": "Bungarus caeruleus",
+      "formValue": "Common Krait",
+      "image": "assets/snakes/common-krait.svg",
+      "description": "Slender, glossy black or bluish-black nocturnal snake typically marked with narrow paired white crossbands along the back. Visual reference only.",
+      "attribution": "Sarp-Rakshak Educational Medical Illustration (Original SVG Diagram)",
+      "license": "CC BY-SA 4.0 (Educational Reference)"
+    },
+    {
+      "id": "russells-viper",
+      "commonName": "Russell's Viper",
+      "scientificName": "Daboia russelii",
+      "formValue": "Russell's Viper",
+      "image": "assets/snakes/russells-viper.svg",
+      "description": "Heavy-bodied tan or brown snake with a distinct flat triangular head and three longitudinal rows of dark-edged oval blotches. Visual reference only.",
+      "attribution": "Sarp-Rakshak Educational Medical Illustration (Original SVG Diagram)",
+      "license": "CC BY-SA 4.0 (Educational Reference)"
+    },
+    {
+      "id": "saw-scaled-viper",
+      "commonName": "Saw-scaled Viper",
+      "scientificName": "Echis carinatus",
+      "formValue": "Saw-scaled Viper",
+      "image": "assets/snakes/saw-scaled-viper.svg",
+      "description": "Small, rough-scaled brownish or sandy snake with a wavy pale flank pattern and a pale arrow or cross mark on the head. Visual reference only.",
+      "attribution": "Sarp-Rakshak Educational Medical Illustration (Original SVG Diagram)",
+      "license": "CC BY-SA 4.0 (Educational Reference)"
+    },
+    {
+      "id": "unknown-snake",
+      "commonName": "Unknown / Not Identified",
+      "scientificName": "Species Unconfirmed",
+      "formValue": "Unknown / Not Identified",
+      "image": "assets/snakes/unknown-snake.svg",
+      "description": "Select this option whenever the snake was not clearly seen or species identification is uncertain. Doctors treat based on clinical assessment, not snake photos.",
+      "attribution": "Sarp-Rakshak Safety Reference Graphic",
+      "license": "CC BY-SA 4.0 (Educational Reference)"
+    }
+  ]
+}

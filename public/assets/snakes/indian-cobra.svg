@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Indian Cobra educational visual reference diagram">
+  <defs>
+    <linearGradient id="bgCobra" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#2c5282"/>
+    </linearGradient>
+    <linearGradient id="hoodGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b5a2b"/>
+      <stop offset="100%" stop-color="#5c3a18"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bgCobra)"/>
+  <rect x="20" y="20" width="600" height="360" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#f2c66d" stroke-opacity="0.35"/>
+  <!-- Raised hood silhouette -->
+  <path d="M320 75 C235 75, 205 155, 235 230 C255 275, 285 310, 295 355 L345 355 C355 310, 385 275, 405 230 C435 155, 405 75, 320 75 Z" fill="url(#hoodGrad)" stroke="#d6a15c" stroke-width="3"/>
+  <!-- Head -->
+  <ellipse cx="320" cy="95" rx="34" ry="26" fill="#6e441e" stroke="#e2b475" stroke-width="2"/>
+  <circle cx="305" cy="90" r="4" fill="#f7fafc"/>
+  <circle cx="335" cy="90" r="4" fill="#f7fafc"/>
+  <!-- Spectacle / binocellate hood mark -->
+  <path d="M282 162 C270 145, 298 135, 304 156 C309 172, 290 175, 282 162 Z" fill="none" stroke="#f6e0b5" stroke-width="6"/>
+  <path d="M358 162 C370 145, 342 135, 336 156 C331 172, 350 175, 358 162 Z" fill="none" stroke="#f6e0b5" stroke-width="6"/>
+  <path d="M294 171 Q320 192 346 171" fill="none" stroke="#f6e0b5" stroke-width="6" stroke-linecap="round"/>
+  <!-- Ventral bands -->
+  <path d="M268 245 Q320 258 372 245" fill="none" stroke="#3b230d" stroke-width="7"/>
+  <path d="M280 282 Q320 293 360 282" fill="none" stroke="#3b230d" stroke-width="7"/>
+  <!-- Labels -->
+  <text x="320" y="46" text-anchor="middle" fill="#f2c66d" font-family="Arial, sans-serif" font-size="15" font-weight="bold" letter-spacing="1.5">EDUCATIONAL VISUAL DIAGRAM — NOT A PHOTOGRAPH</text>
+  <text x="320" y="382" text-anchor="middle" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="14">Indian Cobra (Naja naja) • Expandable Hood &amp; Spectacle Mark</text>
+</svg>

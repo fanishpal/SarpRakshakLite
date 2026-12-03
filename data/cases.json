@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "caseId": "SR-2026-0001",
+      "patientId": null,
+      "submissionType": "public-no-login",
+      "patientName": "ram",
+      "mobile": "6260487827",
+      "age": null,
+      "biteDate": "2026-12-02",
+      "biteTime": "16:08",
+      "bodyLocation": "",
+      "snakeReference": "Unknown / Not Identified",
+      "uploadedPhoto": "case-1796207941256-i8uapw.jpg",
+      "photo": "case-1796207941256-i8uapw.jpg",
+      "location": {
+        "latitude": 22.049331,
+        "longitude": 78.938857,
+        "address": "pola ground"
+      },
+      "dangerSigns": [
+        "Difficulty breathing"
+      ],
+      "symptomNotes": "",
+      "additionalNotes": "",
+      "createdAt": "2026-12-02T10:39:01.276Z",
+      "status": "Submitted"
+    }
+  ]
+}
